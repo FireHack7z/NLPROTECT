@@ -157,19 +157,4 @@ HTML + CSS
   <div class="np-footer">© 2026 NULLZ1N / NULLPROTECT contributors · Licence MIT · Version 5.4.0-rc26</div>
 </section>
 
-============================================================
-4. SEO — MÉTADONNÉES CONSEILLÉES
-============================================================
 
-Titre SEO : NULLPROTECT 5.4.0 RC26 — Moteur cryptographique gratuit | NULLZ1N
-
-Meta description : Découvrez NULLPROTECT, un moteur cryptographique open source sous licence MIT avec SDK Python, PHP, C++, C# et Rust. Chiffrement authentifié, protection de fichiers et API cryptographiques.
-
-Mots-clés : NULLPROTECT, NULLZ1N, cryptographie, chiffrement, bibliothèque cryptographique, Python, PHP, C++, C#, Rust, NPV5FILE, Argon2id, open source.
-
-IMAGE PRODUIT
-Nom conseillé : NULLPROTECT-image-boutique-carre.png
-Format : PNG carré — 1:1
-Usage : vignette de boutique, fiche produit, catalogue et aperçu social.
-
-FIN DE LA FICHE PRODUIT
